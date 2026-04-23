@@ -9,7 +9,7 @@
    - `git log --oneline -3`
 4. Diesen Satz in den Chat schicken:
 
-`Tag 2 starten. Tag 1 ist abgeschlossen. Letzter Commit: 41bd622.`
+`Tag 2 starten. Bitte scaffolde mit TypeScript eine einfache Todo-App.`
 
 ## Stand nach Tag 1
 
@@ -20,20 +20,32 @@
 
 ## Ziel fuer Tag 2
 
-- JavaScript-Grundlagen festigen:
-  - Variablen
-  - Bedingungen
-  - Schleifen
-  - Funktionen
-- Zwei kleine Uebungen coden
-- Ergebnisse committen
+- Projektbasiert lernen (kein trockener Theorieblock)
+- TypeScript-Setup fuer eine simple Todo-App
+- Navigation mit zwei Routen:
+  - `Todo`
+  - `About`
+- Erste Kernfeatures:
+  - Todo hinzufuegen
+  - Todo erledigt markieren
+  - Todo loeschen
+- Kleine, saubere Commits nach jedem funktionierenden Schritt
 
 ## Optional: Mini-Session Plan (60-90 Min)
 
-- 10 min Wiederholung von `day1.js`
-- 35-50 min neue Uebungen
-- 15-20 min Refactor + Commit + Notiz in `progress.md`
+- 10 min Ziel und Struktur festlegen
+- 35-50 min App-Grundgeruest und erste Features bauen
+- 15-20 min Testen, Fragen klaeren, committen, `progress.md` updaten
 
-## Commit-Idee fuer Tag 2
+## Minimaler Start-Stack
 
-`feat: complete day2 javascript fundamentals exercises`
+- React
+- TypeScript
+- Git lokal + GitHub
+- Optional frueh: Tailwind
+
+## Commit-Ideen fuer Tag 2
+
+- `chore: scaffold todo app with typescript`
+- `feat: add todo route and basic list logic`
+- `feat: add about page and navigation`

@@ -9,4 +9,6 @@
 
 ## Tag 2 (vorbereitet)
 - `DAY_2_START.md` als Schnellstart fuer die naechste Session angelegt
-- Ziel gesetzt: JavaScript-Grundlagen + 2 Uebungen
+- Plan angepasst auf projektbasiertes Lernen nach Peer-Input
+- Fokus geaendert auf TypeScript-first Todo-App statt isolierter Theorieuebungen
+- Workflow festgelegt: kleines Feature bauen, verstehen, committen, wiederholen
